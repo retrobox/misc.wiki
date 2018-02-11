@@ -25,8 +25,8 @@ On this wiki, we allow you to use the Retro Box at its maximum potential!
 
 ### Home français
 
-[Home - Documentations](FR)
+[Home - Documentations](FR-Home)
 
 ### English home
 
-[Home - Wiki](EN)
+[Home - Wiki](EN-Home)
