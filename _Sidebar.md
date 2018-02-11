@@ -15,7 +15,7 @@
 
 ## English wiki :
 
-0. [Home]()
+0. [Home](EN-Home)
 1. [Technical specification]()
 2. [Getting Started - with Retropie]()
 3. [Getting Started - with RecalBox]()
