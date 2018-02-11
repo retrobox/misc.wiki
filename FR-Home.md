@@ -17,4 +17,4 @@ Projet en cours de construction, il sera mis en vente: EN JUIN 2018
 **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD, 40 GPIO, sortie composite, support de la caméra<br>
 **Batterie** : ~6-8h life, 3000mAh LiPo battery, charger par USB (Consomme environs 250mAh)<br>
 **Alimentation** : 3.7V, 1000mA max (en chargement)<br>
-Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)<br>
+**Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)<br>
