@@ -1,0 +1,57 @@
+<div align="center" color="#0094D2">
+	<img src="https://raw.githubusercontent.com/RetroBox/RetroBox-Artworks/master/retrobox_logo.png" height="200" alt="W" /><br><br>
+    </div>
+
+# Spécifications matérielles
+
+
+
+## Caractéristiques :
+
+* **CPU** : 1GHz monocœur CPU (BCM2835)
+
+* **RAM** : 512MB RAM
+
+* **Ecran** : 320*240px monochrome + tactile (XPT2046)
+
+* **Son** : enceinte 2W et sortie jack 3.5mm + Mini amplificateur PAM8403
+
+* **Entrées** : Flèches directionnelles, start, select, a, b, c
+
+* **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD, 40 GPIO, sortie composite, support de la caméra
+
+* **Batterie** : ~6-8h life, 3000mAh LiPo battery, charger par USB (Consomme environs 250mAh)
+
+* **Alimentation** : 3.7V, 1000mA max (en chargement)
+
+* **Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)
+
+## Schémas / modèle 3D :
+
+![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_2.png)
+
+![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_3.png)
+
+* Eagles project : link
+
+![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_4.png) Pour ouvrir les schémas, vous devez utilisez Eagle Autodesk
+
+______
+
+* Simulation 3D de la console : link
+
+![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_5.png) Pour ouvrir le fichier STL, vous devez utiliser un logiciel de CAO tel que: Autocad; Design Spark; SolidWorks; Catia
+
+## Boîte (Plexiglass)
+
+Ils y a beaucoup de possibilitées sur la couleur de la RetroBox, mais nous avons un modèle par défaut:
+
+link2
+
+Plexiglass version : link1
+
+## Listes des composants :
+
+Seras ajouté plus tard
+
+
