@@ -32,7 +32,7 @@ Vous pouvez télécharger l'image ici: (lien vers gitlab)
 
 Vous aurez besoin de Etcher.io pour la graver, vous pouvez télécharger ce logiciel ici: [https://etcher.io/](https://etcher.io/)
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_2.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_2.png)
 
 Une fois que vous avez gravé l’image, il vous suffit de brancher la carte SD dans la console, et de la démarrer! Cela fonctionnera parfaitement! (normalement)
 
@@ -40,8 +40,8 @@ Si vous avez des erreurs, dites-le nous et nous vous aiderons! (Email @ ici.)
 
 ## Deuxième étape: Premier démarrage
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_3.png)
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_4.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_3.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_4.png)
 
 Vous avez installé avec succès RetroPie! Attendez de voir le bureau, connectez-la au wifi et passez à l'étape suivante!
 
@@ -51,13 +51,13 @@ Pour vous connecter au wifi, vous avez plusieurs possibilitées :
 
 		Avec les paramètres suivants :
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_5.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_5.png)
 
 Puis, redémarrez la console, allez dans "Wifi" puis dans “import wifi credentials from the text file”.
 
 * Ou en connectant un clavier sur la console, puis aller dans "Connect to wifi network", sélectionner le réseau wifi et indiquer le mot de passe.
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_6.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_7.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_6.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_7.png)
 
 ## Deuxième étape: ajouter des jeux dans la RetroBox
 
@@ -69,11 +69,11 @@ Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
 
 			Password : raspberry
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_8.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_9.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_8.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_9.png)
 
 * **II**. Avec windows [Samba] (oui c’est possible, aucun login est requis) :
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_10.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_11.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_10.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_11.png)
 
 Il suffit d'aller dans le dossier roms et faites glisser déposer vos roms!
 
@@ -89,7 +89,7 @@ Il suffit d'aller dans le dossier roms et faites glisser déposer vos roms!
 
 Yay ! Vous avez réussi à installer RetroPie sur la RetroBox, amusez-vous!
 
-## ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_12.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_13.png)
+## ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_12.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_13.png)
 
 (Crash bandicoot 3 Warped on PS1)
 
@@ -99,7 +99,7 @@ Yay ! Vous avez réussi à installer RetroPie sur la RetroBox, amusez-vous!
 
 * Oui, tu peux faire ça ! Appuyez simplement sur Démarrer et naviguez avec le joystick pour modifier les paramètres.
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_14.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_15.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_14.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_15.png)
 
 ### **FAQ :**
 
@@ -115,5 +115,5 @@ Yay ! Vous avez réussi à installer RetroPie sur la RetroBox, amusez-vous!
 
 		Appuyez simplement sur Démarrer et allez dans "Quit" et cliquez sur "Power Off"!
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_16.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/image_17.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_16.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_17.png)
 
