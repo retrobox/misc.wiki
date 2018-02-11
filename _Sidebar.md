@@ -5,7 +5,7 @@
 ## French Wiki :
 
 0. [Home](FR-Home)
-1. [Spécifications techniques]()
+1. [Spécifications techniques](FR-caractéristiques-techniques)
 2. [Getting Started - avec Retropie]()
 3. [Getting Started - avec RecalBox]()
 4. [Installation manuelle - RetroPie]()
@@ -16,7 +16,7 @@
 ## English wiki :
 
 0. [Home](EN-Home)
-1. [Technical specification]()
+1. [Technical specification](EN-technical-specifications)
 2. [Getting Started - with Retropie]()
 3. [Getting Started - with RecalBox]()
 4. [Manual installation - RetroPie]()
