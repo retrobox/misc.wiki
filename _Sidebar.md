@@ -6,7 +6,7 @@
 
 0. [Home](FR-Home)
 1. [Spécifications techniques](FR-caractéristiques-techniques)
-2. [Getting Started - avec Retropie]()
+2. [Getting Started - avec Retropie](FR-getting-started-avec-retropie)
 3. [Getting Started - avec RecalBox]()
 4. [Installation manuelle - RetroPie]()
 5. [Installation manuelle - RecalBox]()
