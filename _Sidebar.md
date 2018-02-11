@@ -1,6 +1,6 @@
 # RetroBox Wiki Tree
 
-[General home](/)
+[General home](https://github.com/RetroBox/Raspberry-pi-Z-Version/wiki)
 
 ## French Wiki :
 
