@@ -1,4 +1,4 @@
-## Documentations françaises :
+## French Wiki :
 
 
 1. [Spécifications techniques]()
