@@ -1,6 +1,6 @@
 ## French Wiki :
 
-
+0. [Home]()
 1. [Spécifications techniques]()
 2. [Getting Started - avec Retropie]()
 3. [Getting Started - avec RecalBox]()
@@ -11,7 +11,7 @@
 
 ## English wiki :
 
-
+0. [Home]()
 1. [Technical specification]()
 2. [Getting Started - with Retropie]()
 3. [Getting Started - with RecalBox]()
