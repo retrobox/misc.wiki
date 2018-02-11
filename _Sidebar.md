@@ -1,6 +1,6 @@
 # RetroBox Wiki Tree
 
-[General home]()
+[General home](/)
 
 ## French Wiki :
 
