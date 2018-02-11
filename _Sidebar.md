@@ -1,6 +1,6 @@
 ## French Wiki :
 
-0. [Home]()
+0. [Home](FR-Home)
 1. [Spécifications techniques]()
 2. [Getting Started - avec Retropie]()
 3. [Getting Started - avec RecalBox]()
