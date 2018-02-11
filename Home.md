@@ -18,7 +18,7 @@
 </div>
 
 
-Sur ce wiki, nous vous permettent d'utiliser la Retro Box à son potentiel maximal !
+Sur ce wiki, nous vous permettons d'utiliser la RetroBox à son potentiel maximal !
 
 On this wiki, we allow you to use the Retro Box at its maximum potential!
 
