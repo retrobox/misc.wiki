@@ -20,7 +20,7 @@
 
 * **Battery** : ~2-3h life, 3000mAh LiPo battery, charged through USB
 
-* **Powe****r** : 3.3V, 1000mA max
+* **Power** : 3.3V, 1000mA max
 
 * **Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)
 
