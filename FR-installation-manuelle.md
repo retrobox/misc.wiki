@@ -87,7 +87,7 @@ dans /boot/overlays
 
 `mount -o remount, rw /boot`
 
-sudo nano /boot/config.txt
+`sudo nano /boot/config.txt`
 
 ----------------------------------------------------------------------------------
 
@@ -95,7 +95,7 @@ Copier coller :
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_6.png)Faîtes CTRL+C pour copier le code ci-dessus, puis dans putty, faîtes clique droit pour coller !
 
-#tft screen
+`#tft screen
  
 #Waveshare 3.2 TFT Screen
 #same resolution for hdmi and tft
@@ -108,7 +108,7 @@ hdmi_mode=87
 dtparam=spi=on              
 dtoverlay=waveshare32b:rotate=270,speed=82000000
 
-dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4
+dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_7.png)
 
@@ -116,15 +116,15 @@ dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4
 
 Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
-cd /usr/bin
+`cd /usr/bin`
 
-chmod 755 fbcp
+`chmod 755 fbcp`
 
-fbcp
+`fbcp`
 
-mount -o remount, rw /
+`mount -o remount, rw /`
 
-nano /etc/init.d/S11fbcp
+`nano /etc/init.d/S11fbcp`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_8.png)
 
@@ -132,7 +132,7 @@ nano /etc/init.d/S11fbcp
 
 Copier coller :
 
-#!/bin/sh
+`#!/bin/sh
  
 case "$1" in
         start)
@@ -153,37 +153,37 @@ case "$1" in
         *)
                 echo "usage: $0 {start|stop|restart}"
                 ;;
-esac
+esac`
 
 ----------------------------------------------------------------------------------
 
 Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
-cd /etc/init.d/
+`cd /etc/init.d/`
 
-chmod 755 S11fbcp
+`chmod 755 S11fbcp`
 
-nano /recalbox/share/system/recalbox.conf
+`nano /recalbox/share/system/recalbox.conf`
 
 * Changer dans la config :
 
 ----------------------------------------------------------------------------------
 
-#global.videomode=DMT 87 HDMI
+`#global.videomode=DMT 87 HDMI
 global.videomode=default
 
 #global.ratio=auto
-global.ratio=4/3
+global.ratio=4/3`
 
-Cherchez la ligne : "controllers.gpio.enabled=0"
+Cherchez la ligne : "`controllers.gpio.enabled=0`"
 
-Puis remplacer par : "controllers.gpio.enabled=1"
+Puis remplacer par : "`controllers.gpio.enabled=1`"
 
 (Sans les "")
 
-Cherchez la ligne : "**;**system.power.switch=PIN356ONOFFRESET"
+Cherchez la ligne : "`**;**system.power.switch=PIN356ONOFFRESET`"
 
-Puis remplacer par : "system.power.switch=PIN356ONOFFRESET"
+Puis remplacer par : "`system.power.switch=PIN356ONOFFRESET`"
 
 (Sans les "")
 
@@ -191,21 +191,21 @@ Puis remplacer par : "system.power.switch=PIN356ONOFFRESET"
 
 Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
-sudo nano /etc/modules
+`sudo nano /etc/modules`
 
 ----------------------------------------------------------------------------------
 
 Ajouter ceci :
 
-i2c-bcm2708
+`i2c-bcm2708`
 
-i2c-dev
+`i2c-dev`
 
 ----------------------------------------------------------------------------------
 
 Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
-sudo nano /etc/modprobe.d/raspi-blacklist.conf
+`sudo nano /etc/modprobe.d/raspi-blacklist.conf`
 
 ----------------------------------------------------------------------------------
 
@@ -219,31 +219,31 @@ Alors ajouter un # devant "i2c-bcm2708"
 
 Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
-modprobe i2c-bcm2708 i2c-dev
+`modprobe i2c-bcm2708 i2c-dev`
 
-sudo i2cdetect -y 1
+`sudo i2cdetect -y 1`
 
-sudo modprobe mk_arcade_joystick_rpi map=1,"adresse que vous a donné la commande : "sudo i2cdetect -y 1”
+`sudo modprobe mk_arcade_joystick_rpi map=1`,"adresse que vous a donné la commande : "`sudo i2cdetect -y 1`”
 
 (Sans les "")
 
-Exemple  : sudo modprobe mk_arcade_joystick_rpi map=1,0x20
+Exemple  : `sudo modprobe mk_arcade_joystick_rpi map=1,0x20`
 
-ps aux | grep fbcp
+`ps aux | grep fbcp`
 
-reboot
+`reboot`
 
 * Puis lancer WinSCP et connecter vous avec les même login que pour Putty, puis, aller dans :
 
-* /recalbox/system/resources/splash/
+* `/recalbox/system/resources/splash/`
 
 * Et glisser dans WinSCP les fichiers de l’archive :
 
-* recalboxintro.mp4
+* `recalboxintro.mp4`
 
-* logo.png
+* `logo.png`
 
-* logo-version.png
+* `logo-version.png`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_9.png)
 
