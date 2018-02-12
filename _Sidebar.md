@@ -17,7 +17,7 @@
 
 0. [Home](EN-Home)
 1. [Technical specification](EN-technical-specifications)
-2. [Getting Started - with Retropie]()
+2. [Getting Started - with Retropie](EN-getting-started-with-retropie)
 3. [Getting Started - with RecalBox]()
 4. [Manual installation - RetroPie]()
 5. [Manual installation - RecalBox]()
