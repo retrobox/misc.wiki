@@ -95,20 +95,20 @@ Copier coller :
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_6.png)Faîtes CTRL+C pour copier le code ci-dessus, puis dans putty, faîtes clique droit pour coller !
 
-`#tft screen
+`#tft screen`
  
-#Waveshare 3.2 TFT Screen
-#same resolution for hdmi and tft
-hdmi_force_hotplug=1
-hdmi_cvt=320 240 60 1 0 0 0
-hdmi_group=2                
-hdmi_mode=1                 
-hdmi_mode=87                
+`#Waveshare 3.2 TFT Screen`
+`#same resolution for hdmi and tft`
+`hdmi_force_hotplug=1`
+`hdmi_cvt=320 240 60 1 0 0 0`
+`hdmi_group=2`              
+`hdmi_mode=1`                 
+`hdmi_mode=87`             
  
-dtparam=spi=on              
-dtoverlay=waveshare32b:rotate=270,speed=82000000
+`dtparam=spi=on`            
+`dtoverlay=waveshare32b:rotate=270,speed=82000000`
 
-dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4`
+`dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_7.png)
 
@@ -132,28 +132,28 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 Copier coller :
 
-`#!/bin/sh
+`#!/bin/sh`
  
-case "$1" in
-        start)
-                printf "Starting fbcp ... "
-                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
-                echo "done."
-                ;;
-        stop)
-                printf "Stopping fbcp ..."
-                start-stop-daemon -K -q -p /var/run/fbcp.pid
-                echo "done."
-                ;;
-        restart)
-                $0 stop
-                sleep 1
-                $0 start
-                ;;
-        *)
-                echo "usage: $0 {start|stop|restart}"
-                ;;
-esac`
+`case "$1" in`
+        `start)`
+                `printf "Starting fbcp ... "`
+                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec` `/usr/bin/fbcp -- -n`
+                `echo "done."`
+                `;;`
+        `stop)`
+                `printf "Stopping fbcp ..."`
+                `start-stop-daemon -K -q -p /var/run/fbcp.pid`
+                `echo "done."`
+                `;;`
+        `restart)`
+                `$0 stop`
+                `sleep 1`
+                `$0 start`
+                `;;`
+        `*)`
+                `echo "usage: $0 {start|stop|restart}"`
+                `;;
+`esac`
 
 ----------------------------------------------------------------------------------
 
@@ -169,11 +169,11 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 ----------------------------------------------------------------------------------
 
-`#global.videomode=DMT 87 HDMI
-global.videomode=default
+`#global.videomode=DMT 87 HDMI`
+`global.videomode=default`
 
-#global.ratio=auto
-global.ratio=4/3`
+`#global.ratio=auto`
+`global.ratio=4/3`
 
 Cherchez la ligne : "`controllers.gpio.enabled=0`"
 
@@ -209,9 +209,9 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 ----------------------------------------------------------------------------------
 
-Si vous avez la ligne : "i2c-bcm2708"
+Si vous avez la ligne : "`i2c-bcm2708`"
 
-Alors ajouter un # devant "i2c-bcm2708"
+Alors ajouter un # devant "`i2c-bcm2708`"
 
 (Sans les "")
 
