@@ -73,7 +73,7 @@ Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilitées:
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_10.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_11.png)
 
-Pour accéder au serveur SAMBA de la console : Taper \\RETROPIE dans la barre de recherche de windows, ou l'adresse IP de la machine.
+Pour accéder au serveur SAMBA de la console : Taper `\\RETROPIE` dans la barre de recherche de windows, ou l'adresse IP de la machine.
 
 Il suffit d'aller dans le dossier roms et faites glisser déposer vos roms!
 
