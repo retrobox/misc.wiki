@@ -47,7 +47,7 @@
 
 * Graver recalbox.img sur la carte sd avec etcher.io
 
-![image alt text](image_2.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_2.png)
 
 * Aller dans la partition boot de la carte SD puis :
 
@@ -59,11 +59,11 @@ Copier les fichiers :
 
 dans /boot/overlays
 
-![image alt text](image_3.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_3.png)
 
 * Ejecter la carte sd et insérez là dans votre RetroBox et patientez pour le premier démarrage
 
-![image alt text](image_4.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_4.png)
 
 ## Partie sur télévision :
 
@@ -83,9 +83,9 @@ dans /boot/overlays
 
 * Exécutez les commandes suivantes :
 
-![image alt text](image_5.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_5.png)
 
-mount -o remount, rw /boot
+`mount -o remount, rw /boot`
 
 sudo nano /boot/config.txt
 
@@ -93,7 +93,7 @@ sudo nano /boot/config.txt
 
 Copier coller :
 
-![image alt text](image_6.png)Faîtes CTRL+C pour copier le code ci-dessus, puis dans putty, faîtes clique droit pour coller !
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_6.png)Faîtes CTRL+C pour copier le code ci-dessus, puis dans putty, faîtes clique droit pour coller !
 
 #tft screen
  
@@ -110,7 +110,7 @@ dtoverlay=waveshare32b:rotate=270,speed=82000000
 
 dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4
 
-![image alt text](image_7.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_7.png)
 
 ----------------------------------------------------------------------------------
 
@@ -126,7 +126,7 @@ mount -o remount, rw /
 
 nano /etc/init.d/S11fbcp
 
-![image alt text](image_8.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_8.png)
 
 ----------------------------------------------------------------------------------
 
@@ -245,9 +245,9 @@ reboot
 
 * logo-version.png
 
-![image alt text](image_9.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_9.png)
 
-![image alt text](image_10.png)( Vous n’avez plus besoin de manette désormais)
+![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/image_10.png)( Vous n’avez plus besoin de manette désormais)
 
 ## Conclusion :
 
