@@ -23,3 +23,5 @@
 5. [Manual installation - RecalBox](EN-manual-installation-recalbox)
 6. [Questions](EN-FAQ)
 7. [Troubleshouting](EN-troubleshouting)
+<div align="center" color="#0094D2">
+<p>https://img.shields.io/badge/Web-http%3A%2F%2Fretrobox.com-red.svg</div>
