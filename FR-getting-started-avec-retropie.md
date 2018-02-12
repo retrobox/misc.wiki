@@ -97,5 +97,4 @@ Yay ! Vous avez réussi à installer RetroPie sur la RetroBox, amusez-vous!
 ASAP
 
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_16.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_17.png)
 
