@@ -133,27 +133,27 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 Copier coller :
 
 `#!/bin/sh`
- 
-`case "$1" in`
-        `start)`
-                `printf "Starting fbcp ... "`
-                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec` `/usr/bin/fbcp -- -n`
-                `echo "done."`
-                `;;`
-        `stop)`
-                `printf "Stopping fbcp ..."`
-                `start-stop-daemon -K -q -p /var/run/fbcp.pid`
-                `echo "done."`
-                `;;`
-        `restart)`
-                `$0 stop`
-                `sleep 1`
-                `$0 start`
-                `;;`
-        `*)`
-                `echo "usage: $0 {start|stop|restart}"`
-                `;;
-`esac`
+ <br>
+`case "$1" in`<br>
+        `start)`<br>
+                `printf "Starting fbcp ... "`<br>
+                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec`<br> `/usr/bin/fbcp -- -n`<br>
+                `echo "done."`<br>
+                `;;`<br>
+        `stop)`<br>
+                `printf "Stopping fbcp ..."`<br>
+                `start-stop-daemon -K -q -p /var/run/fbcp.pid`<br>
+                `echo "done."`<br>
+                `;;`<br>
+        `restart)`<br>
+                `$0 stop`<br>
+                `sleep 1`<br>
+                `$0 start`<br>
+                `;;`<br>
+        `*)`<br>
+                `echo "usage: $0 {start|stop|restart}"`<br>
+                `;;`<br>
+`esac`<br>
 
 ----------------------------------------------------------------------------------
 
@@ -169,10 +169,10 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 ----------------------------------------------------------------------------------
 
-`#global.videomode=DMT 87 HDMI`
+`#global.videomode=DMT 87 HDMI`<br>
 `global.videomode=default`
 
-`#global.ratio=auto`
+`#global.ratio=auto`<br>
 `global.ratio=4/3`
 
 Cherchez la ligne : "`controllers.gpio.enabled=0`"
