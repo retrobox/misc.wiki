@@ -22,4 +22,4 @@
 4. [Manual installation - RetroPie](EN-manual-installation-retropie)
 5. [Manual installation - RecalBox](EN-manual-installation-recalbox)
 6. [Questions](EN-FAQ)
-7. [Issues](EN-troubleshouting)
+7. [Troubleshouting](EN-troubleshouting)
