@@ -93,24 +93,4 @@ yay ! You have successfully install RetroPie on the RetroBox, have fun !
 (Crash bandicoot 3 Warped on PS1)
 
 ## Other :
-
-### **Adjust settings**
-
-* Yes you can do that ! Just press Start, and navigate with the joystick to change settings. ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_14.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_15.png)
-
-### **FAQ :**
-
-* How can I quit a game ?
-
-		Simply hit the joystick and press select at the same time !
-
-* How can I search specially a game ?
-
-		Simply choose your console and press select button, and here we go !
-
-* How shutdown properly the console ?
-
-		Just press Start and go in "Quit" and hit Power off !
-
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_16.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_17.png)
-
+ASAP
