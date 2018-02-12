@@ -52,7 +52,7 @@
 
 * Ejecter la carte sd et insérez là dans votre RetroBox et patientez pour le premier démarrage
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/http://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_3.png)
+![image alt text](/http://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_3.png)
 
 ## Partie sur télévision :
 
