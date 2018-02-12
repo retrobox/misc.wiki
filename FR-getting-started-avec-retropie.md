@@ -1,4 +1,10 @@
+<div align="center" color="#0094D2">
+	<img src="https://raw.githubusercontent.com/RetroBox/RetroBox-Artworks/master/retrobox_logo.png" height="200" alt="W" /><br><br>
+    
+    
+</div>
 
+# Getting started avec RetroPie et RetroBox 
 
 ## Achetez une RetroBox :
 
