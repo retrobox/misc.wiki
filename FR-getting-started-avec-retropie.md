@@ -4,66 +4,65 @@
     
 </div>
 
-# Getting started avec RetroPie et RetroBox 
+# Getting started with RetroPie and RetroBox 
 
-## Achetez une RetroBox :
+## Get a RetroBox
 
-Pour commander une RetroBox avec quelques accessoires, dirigez-vous vers la boutique [RetroBox Shop](http://retrobox.fr/shop).
+To order a RetroBox along with some cool customization accessories, head to the [RetroBox Shop](http://retrobox.fr/shop).
 
-Pendant que vous attendez que votre RetroBox arrive, vous pouvez commencer à préparer tous les fichiers, lire les manuels dont vous aurez besoin:
+While you wait for your RetroBox to arrive, you can start to prepare every file you will need :
 
  
 
-Si vous voulez tout installer (compétences sur Linux nécessaires)
+* If you want install everything (Linux skills needed)
 
     * Recalbox : [Manual](https://drive.google.com/open?id=1w06ZMCArHC1qK8qX0j_JLuKfD2sKqbaSn_nDLuonUtg) (FR)
 
     * Retropie :  [Manual](https://drive.google.com/open?id=1pGZhI2FC1YAYQxvVyJ1kJKH4sVSmfK1i) (FR)
 
-* Si vous voulez juste graver l'image sur la carte SD, aucune configuration est nécessaire
+* If you just want to burn the img on the SD CARD, no configuration needed
 
-    * Suivez ce guide
+    * Just follow this guide
 
-## Première étape: Télécharger et graver l'image
+## First step : Download, and burn the image
 
-Pour le moment, la dernière version est: 1.00 
+At this time, the latest version is : 1.00 (download link to gitlab)
 
-Vous pouvez télécharger l'image ici: (lien vers gitlab)
+You can download the image here : (link to gitlab)
 
-Vous aurez besoin de Etcher.io pour la graver, vous pouvez télécharger ce logiciel ici: [https://etcher.io/](https://etcher.io/)
+You will need Etcher.io to burn it, you can download this software here : [https://etcher.io/](https://etcher.io/)
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_2.png)
 
-Une fois que vous avez gravé l’image, il vous suffit de brancher la carte SD dans la console, et de la démarrer! Cela fonctionnera parfaitement! (normalement)
+Until you have burn the image, you have just plug the sd card into the slot, and boot it ! It will works perfectly !
 
-Si vous avez des erreurs, dites-le nous et nous vous aiderons! (Email @ ici.)
+If you get any errors, tell it to us, and we will help you ! (Email @  here. )
 
-## Deuxième étape: Premier démarrage
+## Second step : First boot
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_3.png)
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_4.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_3.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_4.png)
 
-Vous avez installé avec succès RetroPie! Attendez de voir le bureau, connectez-la au wifi et passez à l'étape suivante!
+You have successfully install RetroPie ! Wait until you see the desktop, connect it to the wifi, and go to the next step!
 
-Pour vous connecter au wifi, vous avez plusieurs possibilitées :
+To connect to the wifi, you have several possibilities:
 
-* En créant un fichier sur la carte sd dans /boot/ et qui s’appelle : wifikeyfile.txt
+* By creating a file on the root of sd in / boot / and called : wifikeyfile.txt
 
-		Avec les paramètres suivants :
+		With the following parameters:
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_5.png)
 
-Puis, redémarrez la console, allez dans "Wifi" puis dans “import wifi credentials from the text file”.
+Then, restart the console, go to "Wifi" and then "import wifi credentials from the text file".
 
-* Ou en connectant un clavier sur la console, puis aller dans "Connect to wifi network", sélectionner le réseau wifi et indiquer le mot de passe.
+* Or by connecting a keyboard on the console, then go to "Connect to wifi network", select the wireless network and indicate the password.
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_6.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_7.png)
+![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_6.png) !![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_7.png)
 
-## Deuxième étape: ajouter des jeux dans la RetroBox
+## Second step : Add games into the RetroBox
 
-Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
+To add games it’s super simply ! You have many possibility :
 
-* **I**. Avec WinSCP, connectez-vous simplement sur la console en sftp, et ajoutez vos propres jeux
+* **I**. With WinSCP, simply connect on the console with sftp, and add your own games
 
 			Login : pi
 
@@ -71,49 +70,47 @@ Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_8.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_9.png)
 
-* **II**. Avec windows [Samba] (oui c’est possible, aucun login est requis) :
+* **II**. With windows [Samba] (yes it’s possible, no logins required) :
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_10.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_11.png)
 
-Il suffit d'aller dans le dossier roms et faites glisser déposer vos roms!
+Just go into roms folder and drag and drop your roms !
 
-* **III**. Avec l'application, disponible sur iOS et Android, choisissez simplement votre os et ajoutez vos propres jeux, avec la liste ou votre propre rom!
+* **III**. With the app, available on iOS and Android, simply choose your os and add your own games, with the list or your own rom !
 
 [APP PICTURES HERE]
 
-* Plus d'informations ici:
+* More informations here :
 
 [https://github.com/retropie/retropie-setup/wiki/Transferring-Roms](https://github.com/retropie/retropie-setup/wiki/Transferring-Roms)
 
 ## Conclusion :
 
-Yay ! Vous avez réussi à installer RetroPie sur la RetroBox, amusez-vous!
+yay ! You have successfully install RetroPie on the RetroBox, have fun !
 
 ## ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_12.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_13.png)
 
 (Crash bandicoot 3 Warped on PS1)
 
-## Autres :
+## Other :
 
-### **Ajuster les paramètres**
+### **Adjust settings**
 
-* Oui, tu peux faire ça ! Appuyez simplement sur Démarrer et naviguez avec le joystick pour modifier les paramètres.
-
-![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_14.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_15.png)
+* Yes you can do that ! Just press Start, and navigate with the joystick to change settings. ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_14.png)![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_15.png)
 
 ### **FAQ :**
 
-* Comment puis-je quitter un jeu?
+* How can I quit a game ?
 
-		Appuyez simplement sur le joystick et appuyez sur select en même temps!
+		Simply hit the joystick and press select at the same time !
 
-* Comment puis-je rechercher spécialement un jeu?
+* How can I search specially a game ?
 
-		Il suffit de choisir votre console et appuyez sur le bouton de sélection, et c'est parti!
+		Simply choose your console and press select button, and here we go !
 
-* Comment arrêter correctement la console?
+* How shutdown properly the console ?
 
-		Appuyez simplement sur Démarrer et allez dans "Quit" et cliquez sur "Power Off"!
+		Just press Start and go in "Quit" and hit Power off !
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_16.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_17.png)
 
