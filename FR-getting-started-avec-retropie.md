@@ -15,9 +15,9 @@ Pendant que vous attendez que votre RetroBox arrive, vous pouvez commencer à pr
  
 Si vous voulez tout installer (compétences sur Linux nécessaires)
 
-* Recalbox : [Manual](https://drive.google.com/open?id=1w06ZMCArHC1qK8qX0j_JLuKfD2sKqbaSn_nDLuonUtg) (FR)
+* Recalbox : [Manual](FR-installation-manuelle-recalbox) (FR)
 
-* Retropie :  [Manual](https://drive.google.com/open?id=1pGZhI2FC1YAYQxvVyJ1kJKH4sVSmfK1i) (FR)
+* Retropie :  [Manual](FR-installation-manuelle-retropie) (FR)
 
 * Si vous voulez juste graver l'image sur la carte SD, aucune configuration est nécessaire
 
