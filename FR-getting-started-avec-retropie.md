@@ -35,7 +35,7 @@ Vous aurez besoin de Etcher.io pour la graver, vous pouvez télécharger ce logi
 
 Une fois que vous avez gravé l’image, il vous suffit de brancher la carte SD dans la console, et de la démarrer! Cela fonctionnera parfaitement! (normalement)
 
-Si vous avez des erreurs, dites-le nous et nous vous aiderons! (Email @ ici.)
+Si vous avez des erreurs, dites-le nous et nous vous aiderons! `(Email @ ici.)`
 
 ## Deuxième étape: Premier démarrage
 
@@ -45,7 +45,7 @@ Vous avez installé avec succès RetroPie! Attendez de voir le bureau, connectez
 
 Pour vous connecter au wifi, vous avez plusieurs possibilitées :
 
-* En créant un fichier sur la carte sd dans /boot/ et qui s’appelle : wifikeyfile.txt
+* En créant un fichier sur la carte SD dans `/boot/` et qui s’appelle : `wifikeyfile.txt`
 
 		Avec les paramètres suivants :
 
@@ -59,7 +59,7 @@ Puis, redémarrez la console, allez dans "Wifi" puis dans “import wifi credent
 
 ## Deuxième étape: ajouter des jeux dans la RetroBox
 
-Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
+Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilitées:
 
 * **I**. Avec WinSCP, connectez-vous simplement sur la console en sftp, et ajoutez vos propres jeux
 
@@ -72,6 +72,8 @@ Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
 *  **II**. Avec windows [Samba] (oui c’est possible, aucun login est requis) :
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_10.png) ![image alt text](http://retrobox.happyblocks.info/project/Image/getting-started/RetroPie/image_11.png)
+
+Pour accéder au serveur SAMBA de la console : Taper \\RETROPIE dans la barre de recherche de windows, ou l'adresse IP de la machine.
 
 Il suffit d'aller dans le dossier roms et faites glisser déposer vos roms!
 
