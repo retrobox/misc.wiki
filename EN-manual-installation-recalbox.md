@@ -47,7 +47,7 @@
 
 ## On the computer :
 
-* Burn recalbox.img on the sd card with etcher.io
+* Burn `recalbox.img` on the sd card with etcher.io
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_2.png)
 
@@ -55,11 +55,11 @@
 
 Copy these files :
 
-* waveshare35a.dtbo
+* `waveshare35a.dtbo`
 
-* waveshare32b.dtbo
+* `waveshare32b.dtbo`
 
-in /boot/overlays
+in `/boot/overlays`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_3.png)
 
@@ -87,9 +87,9 @@ in /boot/overlays
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_5.png)
 
-mount -o remount, rw /boot
+`mount -o remount, rw /boot`
 
-sudo nano /boot/config.txt
+`sudo nano /boot/config.txt`
 
 ----------------------------------------------------------------------------------
 
@@ -97,20 +97,20 @@ Copy and past :
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_6.png)Do CTRL + C to copy the code above, then in putty, right click with the mouse to paste!
 
-#tft screen
+`#tft screen`
  
-#Waveshare 3.2 TFT Screen
-#same resolution for hdmi and tft
-hdmi_force_hotplug=1
-hdmi_cvt=320 240 60 1 0 0 0
-hdmi_group=2                
-hdmi_mode=1                 
-hdmi_mode=87                
+`#Waveshare 3.2 TFT Screen`
+`#same resolution for hdmi and tft`
+`hdmi_force_hotplug=1`
+`hdmi_cvt=320 240 60 1 0 0 0`
+`hdmi_group=2`                
+`hdmi_mode=1`                 
+`hdmi_mode=87`                
  
-dtparam=spi=on              
-dtoverlay=waveshare32b:rotate=270,speed=82000000
+`dtparam=spi=on`              
+`dtoverlay=waveshare32b:rotate=270,speed=82000000`
 
-dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4
+`dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_7.png)
 
@@ -118,15 +118,15 @@ dtoverlay=pwm-2chan,pin=19,func=2,pin2=13,func2=4
 
 Then do CTRL + X to finish editing and press Y to validate.
 
-cd /usr/bin
+`cd /usr/bin`
 
-chmod 755 fbcp
+`chmod 755 fbcp`
 
-fbcp
+`fbcp`
 
-mount -o remount, rw /
+`mount -o remount, rw /`
 
-nano /etc/init.d/S11fbcp
+`nano /etc/init.d/S11fbcp`
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/manual/RecalBox/EN/image_8.png)
 
@@ -134,28 +134,28 @@ nano /etc/init.d/S11fbcp
 
 Copy and past :
 
-#!/bin/sh
+`#!/bin/sh`
  
-case "$1" in
-        start)
-                printf "Starting fbcp ... "
-                start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec /usr/bin/fbcp -- -n
-                echo "done."
-                ;;
-        stop)
-                printf "Stopping fbcp ..."
-                start-stop-daemon -K -q -p /var/run/fbcp.pid
-                echo "done."
-                ;;
-        restart)
-                $0 stop
-                sleep 1
-                $0 start
-                ;;
-        *)
-                echo "usage: $0 {start|stop|restart}"
-                ;;
-esac
+`case "$1" in`
+        `start)`
+                `printf "Starting fbcp ... "`
+                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exe` `/usr/bin/fbcp -- -n`
+                `echo "done."`
+                `;;`
+        `stop)`
+                `printf "Stopping fbcp ..."`
+                `start-stop-daemon -K -q -p /var/run/fbcp.pid`
+                `echo "done."`
+                `;;`
+        `restart)`
+                `$0 stop`
+                `sleep 1`
+                `$0 start`
+                `;;`
+        `*)`
+                `echo "usage: $0 {start|stop|restart}"`
+                `;;`
+`esac`
 
 ----------------------------------------------------------------------------------
 
