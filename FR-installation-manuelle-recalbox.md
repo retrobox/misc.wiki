@@ -135,24 +135,24 @@ Copier coller :
 `#!/bin/sh`
  <br>
 `case "$1" in`<br>
-        `start)`<br>
-                `printf "Starting fbcp ... "`<br>
-                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec`<br> `/usr/bin/fbcp -- -n`<br>
-                `echo "done."`<br>
-                `;;`<br>
-        `stop)`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`start)`<br>
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;               `printf "Starting fbcp ... "`<br>
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;               `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec`<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `/usr/bin/fbcp -- -n`<br>
+               &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`echo "done."`<br>
+         &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;       `;;`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`stop)`<br>
                 `printf "Stopping fbcp ..."`<br>
                 `start-stop-daemon -K -q -p /var/run/fbcp.pid`<br>
                 `echo "done."`<br>
                 `;;`<br>
         `restart)`<br>
-                `$0 stop`<br>
-                `sleep 1`<br>
-                `$0 start`<br>
-                `;;`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`$0 stop`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`sleep 1`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`$0 start`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`;;`<br>
         `*)`<br>
-                `echo "usage: $0 {start|stop|restart}"`<br>
-                `;;`<br>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`echo "usage: $0 {start|stop|restart}"`<br>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`;;`<br>
 `esac`<br>
 
 ----------------------------------------------------------------------------------
