@@ -135,27 +135,28 @@ Then do CTRL + X to finish editing and press Y to validate.
 Copy and past :
 
 `#!/bin/sh`
- 
-`case "$1" in`
-        `start)`
-                `printf "Starting fbcp ... "`
-                `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exe` `/usr/bin/fbcp -- -n`
-                `echo "done."`
-                `;;`
-        `stop)`
-                `printf "Stopping fbcp ..."`
-                `start-stop-daemon -K -q -p /var/run/fbcp.pid`
-                `echo "done."`
-                `;;`
-        `restart)`
-                `$0 stop`
-                `sleep 1`
-                `$0 start`
-                `;;`
-        `*)`
-                `echo "usage: $0 {start|stop|restart}"`
-                `;;`
-`esac`
+ <br>
+`case "$1" in`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`start)`<br>
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;               `printf "Starting fbcp ... "`<br>
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;               `start-stop-daemon -S -q -m -b -p /var/run/fbcp.pid --exec`<br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `/usr/bin/fbcp -- -n`<br>
+               &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`echo "done."`<br>
+         &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;       `;;`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`stop)`<br>
+                `printf "Stopping fbcp ..."`<br>
+                `start-stop-daemon -K -q -p /var/run/fbcp.pid`<br>
+                `echo "done."`<br>
+                `;;`<br>
+        `restart)`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`$0 stop`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`sleep 1`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`$0 start`<br>
+         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`;;`<br>
+        `*)`<br>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`echo "usage: $0 {start|stop|restart}"`<br>
+        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;`;;`<br>
+`esac`<br>
+
 
 ----------------------------------------------------------------------------------
 
