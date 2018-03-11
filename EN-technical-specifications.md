@@ -10,7 +10,7 @@
 
 * **RAM** : 512MB RAM
 
-* **Display** : 320*240px monochrome + touchscreen (XPT2046)
+* **Display** : 320x240px monochrome + touchscreen (XPT2046)
 
 * **Sound** : speaker and jack output
 
@@ -20,25 +20,24 @@
 
 * **Battery** : ~2-3h life, 3000mAh LiPo battery, charged through USB
 
-* **Power** : 3.3V, 1000mA max
+* **Power** : 5v, asuwantmA max
 
-* **Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)
+* **Dimensions**  : 90x45x12 mm (3.5x1.8x0.5″)
 
 ## Schematics / 3D model :
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_2.png)
+![image alt text](http://retrobox.happyblocks.info/project/firstreleasepcb.png)
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_3.png)
+![image alt text](http://retrobox.happyblocks.info/project/firstreleaseschema.png)
 
-link.
 
-* Eagles project : link
+* Eagles project : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/pcb
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_4.png) To open the project , you will need : Eagle Autodesk
 
 ______
 
-* Simulation 3D de la console : link
+* 3D Simulation : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_5.png) To open STL file, you will need a CAD software like : Autocad; Design Spark; SolidWorks; Catia
 
@@ -46,7 +45,9 @@ ______
 
 They are many possibilities about the color of the RetroBox, but we have default model : 
 
-Plexiglass version : 
+3D model : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
+
+Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
 
 ## Bill of Materials
 
