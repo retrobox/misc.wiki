@@ -10,3 +10,5 @@ Projet en cours de construction, il sera mis en vente: EN JUIN 2018
 ### Fonctionnalitées :
 
 **list here**
+
+Nous sommes désolé mais RecalBox, est désormais plus supporté par RetroBox.
