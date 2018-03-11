@@ -32,13 +32,13 @@
 
 ![image alt text](http://retrobox.happyblocks.info/project/firstreleaseschema.png)
 
-* Eagles project : link
+* Eagles project : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/pcb
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_4.png) Pour ouvrir les schémas, vous devez utilisez Eagle Autodesk
 
 ______
 
-* Simulation 3D de la console : link
+* Simulation 3D de la console : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_5.png) Pour ouvrir le fichier STL, vous devez utiliser un logiciel de CAO tel que: Autocad; Design Spark; SolidWorks; Catia
 
@@ -46,9 +46,9 @@ ______
 
 Ils y a beaucoup de possibilitées sur la couleur de la RetroBox, mais nous avons un modèle par défaut:
 
-link2
+Boitier 3d : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
 
-Plexiglass version : link1
+Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/master/3d
 
 ## Listes des composants :
 
