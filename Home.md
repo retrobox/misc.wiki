@@ -30,3 +30,6 @@ On this wiki, we allow you to use the Retro Box at its maximum potential!
 ### English home
 
 [Home - Wiki](EN-Home)
+
+Nous sommes désolé mais RecalBox, est désormais plus supporté par RetroBox.
+We are sorry but RecalBox, is no longer supported by RetroBox.
