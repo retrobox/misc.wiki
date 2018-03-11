@@ -22,7 +22,7 @@
 
 * **Batterie** : ~6-8h de vie, 3000mAh LiPo batterie, chargée par USB (Consomme environs 450mAh)
 
-* **Alimentation** : 3.7V, 1000mA max (en chargement)
+* **Alimentation** : 5V, asuwantmA max (en chargement)
 
 * **Dimensions**  : 90x45x12 mm (3.5x1.8x0.5″)
 
@@ -42,7 +42,7 @@ ______
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_5.png) Pour ouvrir le fichier STL, vous devez utiliser un logiciel de CAO tel que: Autocad; Design Spark; SolidWorks; Catia
 
-## Boîte (Plexiglass)
+## Boîte (Plexiglass & boitier 3d)
 
 Ils y a beaucoup de possibilitées sur la couleur de la RetroBox, mais nous avons un modèle par défaut:
 
