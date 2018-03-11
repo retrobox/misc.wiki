@@ -12,7 +12,7 @@
 
 * **RAM** : 512MB RAM
 
-* **Ecran** : 320*240px monochrome + tactile (XPT2046)
+* **Ecran** : 320x240px monochrome + tactile (XPT2046)
 
 * **Son** : enceinte 2W et sortie jack 3.5mm + Mini amplificateur PAM8403
 
@@ -20,11 +20,11 @@
 
 * **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD, 40 GPIO, sortie composite, support de la caméra
 
-* **Batterie** : ~6-8h life, 3000mAh LiPo battery, charger par USB (Consomme environs 250mAh)
+* **Batterie** : ~6-8h de vie, 3000mAh LiPo batterie, chargée par USB (Consomme environs 450mAh)
 
 * **Alimentation** : 3.7V, 1000mA max (en chargement)
 
-* **Dimensions**  : 90*45*12 mm (3.5*1.8*0.5″)
+* **Dimensions**  : 90x45x12 mm (3.5x1.8x0.5″)
 
 ## Schémas / modèle 3D :
 
