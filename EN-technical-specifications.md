@@ -41,7 +41,7 @@ ______
 
 ![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_5.png) To open STL file, you will need a CAD software like : Autocad; Design Spark; SolidWorks; Catia
 
-## Case (Plexiglass)
+## Case (Plexiglass & 3d case)
 
 They are many possibilities about the color of the RetroBox, but we have default model : 
 
