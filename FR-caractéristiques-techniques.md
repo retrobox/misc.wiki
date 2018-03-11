@@ -24,7 +24,7 @@
 
 * **Alimentation** : 5V, asuwantmA max (en chargement)
 
-* **Dimensions**  : 90x45x12 mm (3.5x1.8x0.5″)
+* **Dimensions**  : 177.15x66.53x30 mm (6.96x2.59x1.18″)
 
 ## Schémas / modèle 3D :
 
