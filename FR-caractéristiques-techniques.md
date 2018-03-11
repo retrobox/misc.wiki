@@ -28,9 +28,9 @@
 
 ## Schémas / modèle 3D :
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_2.png)
+![image alt text](http://retrobox.happyblocks.info/project/firstreleasepcb.png)
 
-![image alt text](http://retrobox.happyblocks.info/project/Image/hardware-specifications/image_3.png)
+![image alt text](http://retrobox.happyblocks.info/project/firstreleaseschema.png)
 
 * Eagles project : link
 
