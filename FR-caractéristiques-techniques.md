@@ -125,7 +125,7 @@ Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/mas
 |  - LM339 Quad Voltage Comparator | 1 |
 |  - 10k Potentiometers | 1 |
 |  - Lithium Battery | 1 |
-|  - 0.01µf Capacitor FILM |  | 2 |
+|  - 0.01µf Capacitor FILM | 2 |
 |  - 10µf Capacitor | 2 |
 |  - 270 Ohm Resistor | 2 |
 |  - 150 Ohm Resistor | 2 |
