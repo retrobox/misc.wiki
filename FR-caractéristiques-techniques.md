@@ -16,7 +16,7 @@
 
 * **Son** : enceinte 2W et sortie jack 3.5mm + Mini amplificateur PAM8403
 
-* **Entrées** : Flèches directionnelles, start, select, a, b, c
+* **Entrées** : Flèches directionnelles, start, select, a, b, c, l, r
 
 * **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD, 40 GPIO, sortie composite, support de la caméra
 
