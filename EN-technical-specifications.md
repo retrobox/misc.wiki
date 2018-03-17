@@ -14,7 +14,7 @@
 
 * **Sound** : speaker and jack output
 
-* **Input** : Arrows, start, select, a, b, c
+* **Input** : Arrows, start, select, a, b, c, l, r
 
 * **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD card, 40 GPIO, composite video, camera connector
 
