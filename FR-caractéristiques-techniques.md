@@ -111,13 +111,13 @@ Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/mas
 |  ------ | ------ |
 |  - Raspberry Pi Zero W | 1 |
 |  - Ecran 3,2 inch | 1 |
-|  - Joystik Arduino | 1 |
+|  - Joystick Arduino | 1 |
 |  - Lithium Charger | 1 |
 |  - Mini HDMI to HDMI + USB OTG | 1 |
 |  - Button momentary | 7 |
 |  - Jack 3,5 | 1 |
 |  - Pin Header | 40 |
-|  - PCB JLCPCB (lxL) a completer | 1 |
+|  - PCB | 1 |
 |  - Switch | 1 |
 |  - MCP23017 GPIO | 1 |
 |  - 10K ohm resistor | 3 |
