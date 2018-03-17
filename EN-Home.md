@@ -10,15 +10,13 @@ We are sorry but RecalBox, is no longer supported by RetroBox.
 
 ### Features :
 
-
- 
 - Possibility to install NOOBS or Raspbian, with touch support.
-  - Emulated up to 55 consoles with RetroPie
-  - A great autonomy and fast loading
-  - 3W amp, to have the best sound!
-  - Portable, and open-source!
-  - Unlimited space!
-  - An ultra-provided wiki
-  - A staff always at your help
+- Emulated up to 55 consoles with RetroPie
+- A great autonomy and fast loading
+- 3W amp, to have the best sound!
+- Portable, and open-source!
+- Unlimited space!
+- An ultra-provided wiki
+- A staff always at your help
  
   So ? What are you waiting for?
