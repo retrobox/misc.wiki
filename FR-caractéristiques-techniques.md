@@ -53,8 +53,9 @@ Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/mas
 ## Listes des composants :
 
 
-|  - Raspberry Pi Zero W |  | 1 |
+|  Parts |  | Q. |
 |  ------ | ------ | ------ |
+|  - Raspberry Pi Zero W |  | 1 |
 |  - Ecran 3,2 inch |  | 1 |
 |  - Joystik Arduino |  | 1 |
 |  - Lithium Charger |  | 1 |
