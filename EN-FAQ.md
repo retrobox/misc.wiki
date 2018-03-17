@@ -6,7 +6,7 @@
 
 * How can I quit a game ?
 
-		Simply hit the joystick and press select at the same time !
+		Simply hit the joystick and press START at the same time !
 
 * How can I search specially a game ?
 
