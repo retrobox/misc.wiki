@@ -16,9 +16,9 @@ While you wait for your RetroBox to arrive, you can start to prepare every file 
 
 * If you want install everything (Linux skills needed)
 
-    * Recalbox : [Manual](https://drive.google.com/open?id=1w06ZMCArHC1qK8qX0j_JLuKfD2sKqbaSn_nDLuonUtg) (FR)
+    * Recalbox : [Manual](EN-manual-installation-recalbox) (EN) (Warning, no longer supported)
 
-    * Retropie :  [Manual](https://drive.google.com/open?id=1pGZhI2FC1YAYQxvVyJ1kJKH4sVSmfK1i) (FR)
+    * Retropie :  [Manual](EN-manual-installation-retropie) (EN)
 
 * If you just want to burn the img on the SD CARD, no configuration needed
 
