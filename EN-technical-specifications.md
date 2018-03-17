@@ -51,6 +51,35 @@ Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/mas
 
 ## Bill of Materials
 
-Will be completed asap
-
-
+|  Part | Quantity |
+|  ------ | ------ |
+|  - Raspberry Pi Zero W | 1 |
+|  - Screen 3,2 inch | 1 |
+|  - Joystick Arduino | 1 |
+|  - Lithium Charger | 1 |
+|  - Mini HDMI to HDMI + USB OTG | 1 |
+|  - Button momentary | 7 |
+|  - Jack 3,5 | 1 |
+|  - Pin Header | 40 |
+|  - PCB  | 1 |
+|  - Slide Switch | 1 |
+|  - MCP23017 GPIO | 1 |
+|  - 10K ohm resistor | 3 |
+|  - LM339 Quad Voltage Comparator | 1 |
+|  - 10k Potentiometers | 1 |
+|  - Lithium Battery | 1 |
+|  - 0.01µf Capacitor FILM | 2 |
+|  - 10µf Capacitor | 2 |
+|  - 270 Ohm Resistor | 2 |
+|  - 150 Ohm Resistor | 2 |
+|  - SD Card 8gb | 1 |
+|  - Audio amplifier board | 1 |
+|  - 5V Charger | 1 |
+|  - Cardboard box | 1 |
+|  - Zip bag | 1 |
+|  - Heatsink | 1 |
+|  - USB Female Type A | 1 |
+|  - Led 3mm | 1 |
+|  - Speaker 8 Ohm | 1 |
+|  - 5V regulator | 1 |
+|  - Right Angle momentary switch | 2 |
