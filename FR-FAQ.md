@@ -8,7 +8,7 @@
 
 * Comment puis-je quitter un jeu?
 
-	- Appuyez simplement sur le joystick et appuyez sur select en même temps!
+	- Appuyez simplement sur le joystick et appuyez sur START en même temps!
 
 * Comment puis-je rechercher spécialement un jeu?
 
