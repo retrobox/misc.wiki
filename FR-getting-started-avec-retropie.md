@@ -15,7 +15,7 @@ Pendant que vous attendez que votre RetroBox arrive, vous pouvez commencer à pr
  
 Si vous voulez tout installer (compétences sur Linux nécessaires)
 
-* Recalbox : [Manual](FR-installation-manuelle-recalbox) (FR)
+* Recalbox : [Manual](FR-installation-manuelle-recalbox) (FR) (Attention, n'est plus supporté)
 
 * Retropie :  [Manual](FR-installation-manuelle-retropie) (FR)
 
