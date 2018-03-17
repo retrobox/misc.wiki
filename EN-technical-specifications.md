@@ -18,7 +18,7 @@
 
 * **Communication** : 1x mini HDMI, 1x micro USB, 1x micro SD card, 40 GPIO, composite video, camera connector
 
-* **Battery** : ~2-3h life, 3000mAh LiPo battery, charged through USB
+* **Battery** : ~6-8h life, 3000mAh LiPo battery, charged through USB
 
 * **Power** : 5v, asuwantmA max
 
