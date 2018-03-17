@@ -107,7 +107,6 @@ Plexiglass version : https://github.com/RetroBox/Raspberry-pi-Z-Version/tree/mas
 
 ## Listes des composants :
 
-
 |  Pièce | Quantité |
 |  ------ | ------ |
 |  - Raspberry Pi Zero W | 1 |
