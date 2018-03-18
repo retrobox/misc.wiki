@@ -61,16 +61,14 @@
 
 * Aller dans le menu RetroPie, puis dans "Wifi"
 
-		Vous avez plusieurs façon de configurer un reseau wifi :
+* Vous avez plusieurs façon de configurer un réseau wifi :
+![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_6.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_4.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_5.png)
 
-    * 
-    * ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_6.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_4.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_5.png)
-
-* Avec le fichier "wifikeyfile.txt", vous avez juste à l’importer dans le menu (enregistrer sous /boot/wifikeyfile.txt)						![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_7.png)
+* Avec le fichier "wifikeyfile.txt", vous avez juste à l’importer dans le menu (enregistrer sous /boot/wifikeyfile.txt)					![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_7.png)
 
 * En branchant un clavier
 
-* ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_9.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_8.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_10.png)
+![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_9.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_8.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_10.png)
 
 * Aller dans "Raspi-Config", puis dans Connexion, puis activer le SSH
 
@@ -86,13 +84,13 @@
 
 ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_11.png)
 
-* Config principale de la RetroBox :					
+## Configuration principale de la RetroBox :					
 
-Pour pouvoir utiliser l’écran, il vous faut exécuter certaine commande		 ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_12.png)
+Pour pouvoir utiliser l’écran, il vous faut exécuter certaine commande		 
 
 en SSH.										
 
-1. *git clone **[https://github.com/swkim01/waveshare-dtoverlays.gi*t](https://github.com/swkim01/waveshare-dtoverlays.git)
+1. *git clone* *[https://github.com/swkim01/waveshare-dtoverlays.git](https://github.com/swkim01/waveshare-dtoverlays.git)*
 
 2. *sudo cp waveshare-dtoverlays/waveshare32b-overlay.dtb /boot/overlays/waveshare32b.dtbo*
 
@@ -102,7 +100,7 @@ en SSH.
 
 *Ajouter :*
 
-1. *# Uncomment some or all of these to enable the optional hardware interfaces*
+1. #Add Screen, overclock and sound
 
 2. *dtparam=i2c_arm=on*
 
@@ -140,7 +138,7 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 2. *sudo apt-get install cmake*
 
-3. *git clone **[https://github.com/tasanakorn/rpi-fbc*p](https://github.com/tasanakorn/rpi-fbcp)
+3. *git clone* *[https://github.com/tasanakorn/rpi-fbcp](https://github.com/tasanakorn/rpi-fbcp)*
 
 4. *cd rpi-fbcp/*
 
@@ -158,7 +156,7 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_14.png)
 
-*(Tout en bas de la page,***_ _****AVANT*** "exit 0" rajouter : *
+(Tout en bas de la page, **AVANT** "exit 0" rajouter : 
 
 **/usr/local/bin/fbcp &**
 
@@ -176,7 +174,8 @@ Une fois redémarrer l’écran et le son devrait fonctionner, mais pas le joyst
 
 * Configuration des joystick et des boutons :
 
-Installation de "mk_arcade_joystick_rpi":				![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_17.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_18.png)
+Installation de "mk_arcade_joystick_rpi":	
+			![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_17.png)
 
 ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_19.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_20.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_21.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_22.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_23.png)![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_24.png)
 
