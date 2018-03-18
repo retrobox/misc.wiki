@@ -172,7 +172,7 @@ Puis faîtes CTRL + X pour finir l’édition puis appuyez sur Y pour valider.
 
 Une fois redémarrer l’écran et le son devrait fonctionner, mais pas le joystick, et les boutons
 
-* Configuration des joystick et des boutons :
+## Configuration des joystick et des boutons :
 
 Installation de "mk_arcade_joystick_rpi":	
 
