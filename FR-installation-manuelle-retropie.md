@@ -195,17 +195,16 @@ Puis regardez l’adresse du chip :
 
 Vous avez donc une valeur égale à 0x20 (Notez le c’est important)
 
-![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_26.png)Faîtes CTRL+C pour copier le code ci-dessus, puis dans putty, faîtes clique droit pour coller !
 
-* Installer des jeux : Suivre le Getting Started
+Installation terminé !
 
 ![image alt text](https://retrobox.happyblocks.info/project/Image/manual/RetroPie/FR/image_27.png)( Vous n’avez plus besoin de manette désormais)
 
 ## Conclusion :
 
-Et voilà vous avez réussi l’installation de RetroPie sur la raspberry pi ! Pour continuer l’installation, regarder sur l’autre manuel pour installer des jeux. 
+Après avoir réussi l'installation manuelle de RetroPie, vous pouvez désormais suivre ce manuel [ICI](FR-getting-started-avec-retropie) pour installer des jeux, si vous avez des problèmes qui ne sont pas lister contacter nous !
 
 ## Problèmes :
 
-* LISTER LES PROBLÈMES RÉCURRENT
+* Asap
 
