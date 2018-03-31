@@ -4,10 +4,10 @@ __License :__
 
 __Copyright :__
 
-RetroBox & StoneSet & Wabfall & Pizzacus
+RetroBox & StoneSet & Wabfall & Lefuturiste & Pizzacus
 
 ~ - ~
 
-Site officiel : https://retrobox.github.io/
-Official website : https://retrobox.github.io/
+Site officiel : https://retrobox.tech
+Official website : https://retrobox.tech
 Made with ❤️ in France 
