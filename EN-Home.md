@@ -1,5 +1,5 @@
 <div align="center" color="#0094D2">
-	<img src="https://raw.githubusercontent.com/RetroBox/RetroBox-Artworks/master/retrobox_logo.png" height="200" alt="W" /><br><br>
+	<img src="https://stoneset.pw/images/retrobox.jpg" height="200" alt="W" /><br><br>
     </div>
 
 ### The project : 
