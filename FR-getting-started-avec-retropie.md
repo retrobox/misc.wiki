@@ -1,5 +1,5 @@
 <div align="center" color="#0094D2">
-	<img src="https://raw.githubusercontent.com/RetroBox/RetroBox-Artworks/master/retrobox_logo.png" height="200" alt="W" /><br><br>
+	<img src="https://raw.githubusercontent.com/retrobox/artworks/master/Illustration.png" height="200" alt="" /><br><br>
     
     
 </div>
@@ -8,7 +8,7 @@
 
 ## Achetez une RetroBox :
 
-Pour commander une RetroBox avec quelques accessoires, dirigez-vous vers la boutique [RetroBox Shop](http://retrobox.fr/shop).
+Pour commander une RetroBox avec quelques accessoires, dirigez-vous vers la boutique [RetroBox Shop](http://retrobox.tech/shop).
 
 Pendant que vous attendez que votre RetroBox arrive, vous pouvez commencer à préparer tous les fichiers, lire les manuels dont vous aurez besoin:
 
@@ -43,7 +43,7 @@ Si vous avez des erreurs, dites-le nous et nous vous aiderons! `(Email @ ici.)`
 
 Vous avez installé avec succès RetroPie! Attendez de voir le bureau, connectez-la au wifi et passez à l'étape suivante!
 
-Pour vous connecter au wifi, vous avez plusieurs possibilitées :
+Pour vous connecter au wifi, vous avez plusieurs possibilités :
 
 * En créant un fichier sur la carte SD dans `/boot/` et qui s’appelle : `wifikeyfile.txt`
 
@@ -59,7 +59,7 @@ Puis, redémarrez la console, allez dans "Wifi" puis dans “import wifi credent
 
 ## Deuxième étape: ajouter des jeux dans la RetroBox
 
-Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilitées:
+Pour ajouter des jeux, c'est super simple! Vous avez beaucoup de possibilités:
 
 * **I**. Avec WinSCP, connectez-vous simplement sur la console en sftp, et ajoutez vos propres jeux
 
