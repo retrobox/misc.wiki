@@ -1,5 +1,5 @@
 <div align="center" color="#0094D2">
-	<img src="https://raw.githubusercontent.com/RetroBox/RetroBox-Artworks/master/retrobox_logo.png" height="200" alt="W" /><br><br>
+	<img src="https://raw.githubusercontent.com/retrobox/artworks/master/Illustration.png" height="200" alt="" /><br><br>
     
     
 </div>
@@ -8,7 +8,7 @@
 
 ## Get a RetroBox
 
-To order a RetroBox along with some cool customization accessories, head to the [RetroBox Shop](http://retrobox.fr/shop).
+To order a RetroBox along with some cool customization accessories, head to the [RetroBox Shop](http://retrobox.tech/shop).
 
 While you wait for your RetroBox to arrive, you can start to prepare every file you will need :
 
