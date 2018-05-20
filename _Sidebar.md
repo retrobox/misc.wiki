@@ -19,4 +19,4 @@
 3. [Manual installation - RetroPie](EN-manual-installation-retropie)
 4. [Questions](EN-FAQ)
 5. [Troubleshouting](EN-troubleshouting)
-<div align="center" color="#0094D2"> <a href="https://retrobox.com"><img src="https://img.shields.io/badge/Web-http%3A%2F%2Fretrobox.com-red.svg"></a></div>
+<div align="center" color="#0094D2"> <a href="https://retrobox.tech"><img src="https://img.shields.io/badge/Web-https%3A%2F%2Fretrobox.tech-red.svg"></a></div>
