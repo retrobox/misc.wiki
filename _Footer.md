@@ -4,7 +4,7 @@ __License :__
 
 __Copyright :__
 
-RetroBox & StoneSet & Wabfall & Lefuturiste & Pizzacus
+RetroBox & StoneSet & Wabfall & Lefuturiste
 
 ~ - ~
 
